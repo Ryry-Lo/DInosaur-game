@@ -1,0 +1,33 @@
+body {
+  margin: 0;
+}
+
+/* The game wrapper holds the repeating ground background. */
+.game {
+  background-image: url('./Dino-ground.gif');
+  background-size: auto 100%;
+  background-position: 0 bottom;
+  background-repeat: repeat-x;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.Dino-header {
+  position: relative;
+  height: 100vh;
+}
+
+#mario {
+  display: block;
+  width: 80px;
+  height: 80px;
+  background-image: url('./Mario-run.gif');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: absolute;
+  bottom: 24px;
+  left: 150px;
+  z-index: 2;
+}
